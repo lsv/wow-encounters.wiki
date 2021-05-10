@@ -3,6 +3,8 @@ Stone Legion
 
 [More in-depth description of the fight can be found here](https://complexity.gg/heroic-stone-legion-generals-boss-guide/)
 
+![](https://github.com/lsv/wow-encounters/raw/main/general-1%20(1).png)
+
 # Phase 1
 
 ### Everybody
@@ -64,5 +66,3 @@ LUST at the beginning of this phase
 * Do NOT stand on your tank buddy
 * Tank Grashal and Kaal close to each other, but not facing in the same direction
 * Do NOT hit your tank buddy with Serrated Swipe (frontal)
-
-![](https://github.com/lsv/wow-encounters/raw/main/general-1.png)
