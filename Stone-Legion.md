@@ -60,5 +60,3 @@ LUST at the beginning of this phase
 * Do NOT stand on your tank buddy
 * Tank Grashal and Kaal on close to each other, but not facing in the same direction
 * Do NOT hit your tank buddy with Serrated Swipe (frontal)
-
-![](generals-1.jpg)
