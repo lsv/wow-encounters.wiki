@@ -1,6 +1,8 @@
 Stone Legion
 ------------
 
+[More in-depth description of the fight can be found here](https://complexity.gg/heroic-stone-legion-generals-boss-guide/)
+
 # Phase 1
 
 ### Everybody
