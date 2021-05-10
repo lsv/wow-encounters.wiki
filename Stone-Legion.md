@@ -11,6 +11,7 @@ Stone Legion
 * Everybody go to STAR when soak is called (not the active tank)
 
 ### Tanks
+* Tank the bosses away from the raid
 * Make sure to use AM for the first Serrated Swipe you take
 * and an actual cooldown for the 2nd. 
 * If you get a 3rd Slash, use another CD and call for an external
