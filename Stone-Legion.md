@@ -59,6 +59,7 @@ LUST at the beginning of this phase
 * Stand at your positions, and handle the same thing from phase 1 and phase 2
 
 ### Tanks
+* Tank the bosses away from the raid
 * Do NOT stand on your tank buddy
 * Tank Grashal and Kaal close to each other, but not facing in the same direction
 * Do NOT hit your tank buddy with Serrated Swipe (frontal)
